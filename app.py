@@ -27,7 +27,7 @@ st.markdown("""
     """, unsafe_allow_html=True)
 
 # 标题
-st.title("AIS 骨代谢异常风险预测模拟器")
+st.title("AIS 低骨密度风险预测模拟器")
 st.markdown("Adolescent Idiopathic Scoliosis (AIS) Low Bone Mass Risk Calculator")
 st.markdown("---")
 
